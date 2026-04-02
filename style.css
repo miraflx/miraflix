@@ -1,0 +1,83 @@
+body{
+    background:#0d0f1a;
+    color:white;
+    font-family:Arial;
+    margin:0;
+  }
+  
+  header{
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    background:#111;
+  }
+  
+  input{
+    padding:10px;
+    border-radius:20px;
+    border:none;
+    width:40%;
+  }
+  
+  .movies{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  
+  .card{
+    width:200px;
+    margin:15px;
+    background:#141726;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+  }
+  
+  .card img{
+    width:100%;
+    border-radius:10px;
+  }
+  
+/* Styles for comment section */
+.comment-section {
+  margin-top: 30px;
+  padding: 15px;
+  border-top: 2px solid #ccc;
+}
+
+.comment-section textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.comment-section button {
+  background-color: #ff3b3f;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.comment-section button:hover {
+  background-color: #e02b2f;
+}
+
+/* Styles for social icons */
+.social-icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
